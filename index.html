@@ -1,11 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mi Sitio Web - HTML5 Semántico</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+
+    <header id="inicio">
+        <h1 class="header__titulo">Mi Sitio Web</h1>
+        <p class="header__subtitulo">Bienvenido a nuestro sitio</p>
+    </header>
+
+    <nav class="navbar">
+        <ul class="navbar__lista">
+            <li><a href="#inicio" class="navbar__enlace">Inicio</a></li>
+            <li><a href="#articulos" class="navbar__enlace">Artículos</a></li>
+            <li><a href="#servicios" class="navbar__enlace">Servicios</a></li>
+            <li><a href="#contacto" class="navbar__enlace">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor-principal">
+        
+        <section id="articulos" class="seccion">
+            <h2>Nuestros Artículos</h2>
+
+            <article class="articulo">
+                <h3 class="articulo__titulo">Fundamentos de HTML5 Semántico</h3>
+                
+            
+                <img src="/imagenes/descarga.jpg" alt="Imagen representativa de HTML5" class="articulo__imagen">
+                
+                <p class="articulo__contenido">
+                    HTML5 es la versión más reciente de HTML que trae consigo nuevas etiquetas semánticas
+                    que mejoran la estructura y accesibilidad del contenido web. Estas etiquetas ayudan a los
+                    navegadores y motores de búsqueda a entender mejor el significado del contenido.
+                </p>
+                
+                <p class="articulo__contenido">
+                    El uso correcto de etiquetas semánticas como &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;,
+                    &lt;article&gt;, &lt;section&gt;, &lt;aside&gt; y &lt;footer&gt; es fundamental para crear
+                    sitios web accesibles y bien estructurados.
+                </p>
+
+                
+                <button class="articulo__boton">Leer más</button>
+            </article>
+        </section>
+
+        <section id="servicios" class="seccion seccion--columnas">
+            <h2>Nuestros Servicios</h2>
+            <div class="servicios__lista">
+                <div class="servicio">
+                    <h3>Desarrollo Web</h3>
+                    <p>Creación de sitios web modernos y responsivos.</p>
+                </div>
+                <div class="servicio">
+                    <h3>Diseño UI/UX</h3>
+                    <p>Interfaces intuitivas y atractivas para usuarios.</p>
+                </div>
+                <div class="servicio">
+                    <h3>Optimización SEO</h3>
+                    <p>Mejora la visibilidad en motores de búsqueda.</p>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <aside class="barra-lateral">
+        <h3 class="barra-lateral__titulo">Información Adicional</h3>
+        <ul class="barra-lateral__lista">
+            <li>Responsive Design</li>
+            <li>CSS Flexbox</li>
+            <li>CSS Grid</li>
+            <li>BEM Methodology</li>
+        </ul>
+    </aside>
+
+    <footer id="contacto" class="footer">
+        <p class="footer__texto">&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>
